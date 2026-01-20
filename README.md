@@ -1,5 +1,5 @@
 # suc-my-AppImage
-n8n  openwebui   JupyterLab
+n8n  openwebui   JupyterLab  bolt
 
 
 
